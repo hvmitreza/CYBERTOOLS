@@ -1,0 +1,369 @@
+/* ===== Global Settings ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050609;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* ===== Header ===== */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+    border-bottom: 1px solid #39ff8830;
+    background: #15182180;
+    backdrop-filter: blur(15px);
+}
+
+header h2 {
+    font-size: 28px;
+}
+
+header h2 span {
+    color: #39ff88;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #39ff88;
+}
+
+/* ===== Hero Section ===== */
+
+.hero {
+    text-align: center;
+    padding: 150px 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    color: #39ff88;
+}
+
+.hero p {
+    color: #aabbD4;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+/* ===== Button ===== */
+
+button {
+    background: #39ff88;
+    color: #050609;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    box-shadow: 0 0 25px #39ff88;
+    transform: translateY(-3px);
+}
+/* ===== Tools Section ===== */
+
+.tools-section {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+.tools-section h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.tools-section h2 span {
+    color: #39ff88;
+}
+
+.section-description {
+    color: #aabbD4;
+    margin-bottom: 45px;
+}
+
+/* ===== Tools Grid ===== */
+
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* ===== Tool Cards ===== */
+
+.tool-card {
+    background: rgba(21, 24, 33, 0.65);
+    border: 1px solid rgba(57, 255, 136, 0.2);
+    backdrop-filter: blur(15px);
+    border-radius: 18px;
+    padding: 30px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.tool-card:hover {
+    transform: translateY(-8px);
+    border-color: #39ff88;
+    box-shadow: 0 0 20px #39ff8830;
+}
+
+.tool-card h3 {
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.tool-card p {
+    color: #aabbD4;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.tool-card a {
+    color: #39ff88;
+    text-decoration: none;
+    font-weight: bold;
+}
+/* ===== About Developer ===== */
+
+.about-section {
+    padding: 100px 7%;
+    text-align: center;
+}
+
+.about-section h2 {
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.about-section h2 span {
+    color: #39ff88;
+}
+
+.developer-card {
+    max-width: 600px;
+    margin: auto;
+    padding: 45px 30px;
+
+    background: rgba(21, 24, 33, 0.65);
+    border: 1px solid rgba(57, 255, 136, 0.25);
+
+    backdrop-filter: blur(15px);
+    border-radius: 22px;
+
+    transition: 0.3s;
+}
+
+.developer-card:hover {
+    border-color: #39ff88;
+    box-shadow: 0 0 25px #39ff8830;
+    transform: translateY(-5px);
+}
+
+.developer-icon {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.developer-card h3 {
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.developer-role {
+    color: #39ff88;
+    margin-bottom: 20px;
+}
+
+.developer-description {
+    color: #aabbD4;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.github-link {
+    display: inline-block;
+    color: #39ff88;
+    text-decoration: none;
+    border: 1px solid #39ff88;
+    padding: 12px 25px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.github-link:hover {
+    background: #39ff88;
+    color: #050609;
+}
+/* ===== Responsive Design ===== */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 100px 20px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .tools-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-section {
+        padding: 70px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .tools-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .tools-section h2,
+    .about-section h2 {
+        font-size: 28px;
+    }
+
+}
+.learn-section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.learn-section h2 {
+    color: #ffffff;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.learn-section h2 span {
+    color: #39FF88;
+}
+
+.learn-section > p {
+    color: #AABBD4;
+    max-width: 650px;
+    margin: 0 auto 40px;
+    line-height: 1.8;
+}
+
+.learn-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.learn-card {
+    background: rgba(21, 24, 33, 0.65);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(57, 255, 136, 0.2);
+    border-radius: 18px;
+    padding: 30px 20px;
+    transition: 0.3s;
+}
+
+.learn-card:hover {
+    transform: translateY(-8px);
+    border-color: #39FF88;
+    box-shadow: 0 0 20px rgba(57, 255, 136, 0.15);
+}
+
+.learn-card h3 {
+    color: #39FF88;
+    margin-bottom: 15px;
+}
+
+.learn-card p {
+    color: #AABBD4;
+    line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+    .learn-cards {
+        grid-template-columns: 1fr;
+    }
+}
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    min-height: 500px;
+    padding: 60px 8%;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-image {
+    flex: 1.7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 840px;
+    height: auto;
+    border-radius: 20px;
+    object-fit: contain;
+    filter: drop-shadow(0 0 30px rgba(57, 255, 136, 0.3));
+}
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image img {
+        max-width: 350px;
+    }
+}

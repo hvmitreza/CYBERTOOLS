@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CyberTools | Explore. Analyze. Secure.</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>Cyber<span>Tools</span></h2>
+
+      <nav>
+    <a href="#home">Home</a>
+    <a href="#tools">Tools</a>
+    <a href="#learn">Learn</a>
+    <a href="#about">About Developer</a>
+</nav>
+    </header>
+
+    <main>
+       <section class="hero" id="home">
+
+    <div class="hero-content">
+        <h1>Explore. Analyze. Secure.</h1>
+
+        <p>
+            Your Cybersecurity Toolkit
+        </p>
+
+        <button onclick="document.getElementById('tools').scrollIntoView({ behavior: 'smooth' })">
+            Explore Tools
+        </button>
+    </div>
+
+    <div class="hero-image">
+        <img src="./image/hacker.png" alt="Cybersecurity Hacker">
+    </div>
+
+</section>
+        <section class="tools-section" id="tools">
+
+    <h2>Explore Our <span>Tools</span></h2>
+
+    <p class="section-description">
+        Powerful tools for your everyday cybersecurity needs.
+    </p>
+
+   <div class="tool-card">
+    <h3>Password Strength Checker</h3>
+
+    <p>Check the strength of your password.</p>
+
+    <input
+        type="password"
+        id="passwordInput"
+        placeholder="Enter your password"
+    >
+
+    <button onclick="checkPassword()">
+        Check Password
+    </button>
+
+    <p id="passwordResult"></p>
+</div>
+
+  <div class="tool-card">
+    <h3>DNS Lookup</h3>
+    <p>Find DNS records of a domain.</p>
+
+    <input
+        type="text"
+        id="dnsInput"
+        placeholder="Enter domain (e.g. google.com)"
+    >
+
+    <button onclick="lookupDNS()">
+        Lookup DNS
+    </button>
+
+    <pre id="dnsResult"></pre>
+</div>
+
+  <div class="tool-card">
+    <h3>IP Lookup</h3>
+    <p>Find the country and location of an IP address.</p>
+
+    <input
+        type="text"
+        id="ipInput"
+        placeholder="Enter an IP address..."
+    >
+
+    <button onclick="lookupIP()">
+        Lookup IP
+    </button>
+
+    <pre id="ipResult"></pre>
+</div>
+
+    <pre id="ipResult"></pre>
+</div>
+
+        <div class="tool-card">
+    <h3>Hash Generator</h3>
+    <p>Generate SHA-256 hash from text.</p>
+
+    <textarea id="hashInput" placeholder="Enter text..."></textarea>
+
+    <button onclick="generateHash()">Generate SHA-256</button>
+
+    <pre id="hashResult"></pre>
+</div>
+
+        \<div class="tool-card">
+    <h3>Base64 Encoder / Decoder</h3>
+    <p>Encode and decode Base64 text.</p>
+
+    <textarea id="base64Input" placeholder="Enter your text..."></textarea>
+
+    <button onclick="encodeBase64()">Encode</button>
+    <button onclick="decodeBase64()">Decode</button>
+
+    <pre id="base64Result"></pre>
+</div>
+
+       <div class="tool-card">
+    <h3>JSON Formatter</h3>
+    <p>Format and validate JSON data.</p>
+
+    <textarea id="jsonInput" placeholder="Paste your JSON here..."></textarea>
+
+    <button onclick="formatJSON()">Format JSON</button>
+
+    <pre id="jsonResult"></pre>
+</div>
+
+    </div>
+
+</section>
+
+<section class="learn-section" id="learn">
+   <h2>How to Use <span>CyberTools</span></h2>
+
+<p>
+    Learn how to use CyberTools effectively through simple guides,
+    practical examples and step-by-step tutorials.
+</p>
+
+<<div class="learn-cards">
+
+    <div class="learn-card" onclick="showLesson('password')">
+        <h3>Password Strength Checker</h3>
+        <p>Learn how to check password strength and understand security levels.</p>
+    </div>
+
+    <div class="learn-card" onclick="showLesson('base64')">
+        <h3>Base64 Encoder / Decoder</h3>
+        <p>Learn how to encode and decode text using Base64.</p>
+    </div>
+
+    <div class="learn-card" onclick="showLesson('json')">
+        <h3>JSON Formatter</h3>
+        <p>Learn how to format and validate JSON data.</p>
+    </div>
+
+    <div class="learn-card" onclick="showLesson('hash')">
+        <h3>Hash Generator</h3>
+        <p>Learn how SHA-256 generates a unique hash from text.</p>
+    </div>
+
+    <div class="learn-card" onclick="showLesson('ip')">
+        <h3>IP Lookup</h3>
+        <p>Learn how to find geographical information about an IP address.</p>
+    </div>
+
+    <div class="learn-card" onclick="showLesson('dns')">
+        <h3>DNS Lookup</h3>
+        <p>Learn how to explore DNS records of a domain.</p>
+    </div>
+
+</div>
+<div id="lessonContent" class="lesson-content"></div>
+
+</section>
+<section class="about-section" id="about">
+
+    <h2>About the <span>Developer</span></h2>
+
+    <div class="developer-card">
+
+        <div class="developer-icon">
+            🛡️
+        </div>
+
+        <h3>Hamidreza Jafari Moghadam</h3>
+
+        <p class="developer-role">
+            Developer & Cybersecurity Enthusiast
+        </p>
+
+        <p class="developer-description">
+            Passionate about technology, cybersecurity,
+            programming and building useful digital tools.
+        </p>
+
+        <a href="#" class="github-link">
+            Visit GitHub →
+        </a>
+
+    </div>
+
+</section>
+    </main>
+<footer class="footer">
+
+    <h3>Cyber<span>Tools</span></h3>
+
+    <p>Explore. Analyze. Secure.</p>
+
+    <p class="copyright">
+        © 2026 CyberTools. All Rights Reserved.
+    </p>
+
+    <p class="footer-version">
+        Built with passion for Cybersecurity.
+    </p>
+
+</footer>
+    <script src="script.js"></script>
+
+</body>
+</html>
